@@ -14,6 +14,16 @@ This community package works with **App Builder projects and tables**. Docs, She
 
 [Follow the Cloud installation and first-read walkthrough](https://blog.appstruct.ai/blog/n8n-polling-triggers-appstruct?utm_source=github&utm_medium=referral&utm_campaign=n8n_cloud_20261125&utm_content=cloud_first_read_readme_01#install-on-n8n-cloud), then compare a returned project ID and name with your AppStruct Apps library. The Cloud steps follow n8n's documentation and release notice; they have not been independently executed in an AppStruct-owned Cloud instance. The free ten-event browser example remains available without an account.
 
+## Watch a real AppStruct + n8n queue-review lesson
+
+[Watch the full tutorial on YouTube (6:52)](https://www.youtube.com/watch?v=azhahhDs6vU). Follow real n8n editor actions: import the workflow, map five source fields, select your saved connection, inspect a live read, download the CSV and recognize an incomplete result. English captions and chapters are included.
+
+<a href="https://www.youtube.com/watch?v=azhahhDs6vU"><img src="https://blog.appstruct.ai/static/images/blog/n8n-queue-full-tutorial.jpg" width="480" alt="Watch the AppStruct and n8n request-queue review tutorial: CSV and exception summary." /></a>
+
+[Get the free workflow, six fictional practice rows and observed CSV](https://blog.appstruct.ai/blog/n8n-service-request-queue-audit?utm_source=github&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_table_digest_repo_01#watch-the-full-beginner-tutorial). The repository's [connected-table example](examples/service-request-queue-review.json) embeds the same video in a Sticky Note.
+
+The lesson uses an isolated AppStruct teaching table: 6 rows reviewed, 4 needing review and 2 clean. It leaves source records unchanged. The optional email demonstration captures a message on a local SMTP server; it does not demonstrate external delivery. The narration uses a synthetic English voice. The workflow was re-submitted to n8n on December 1 and is under review; it is not an approved catalog template. This documentation update does not change the npm package version.
+
 ## Try the polling example before connecting an account
 
 [Watch the 30-second illustrated guide](https://blog.appstruct.ai/blog/n8n-polling-triggers-appstruct?utm_source=github&utm_medium=referral&utm_campaign=n8n_polling_clip_20261121&utm_content=polling_clip_readme_01#n8n-polling-video). English captions, a transcript and an MP4 download are included.

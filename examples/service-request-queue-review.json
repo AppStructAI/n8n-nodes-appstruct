@@ -2,6 +2,22 @@
   "name": "Review AppStruct service requests and email an exception summary",
   "nodes": [
     {
+      "name": "Watch the full beginner tutorial",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "parameters": {
+        "content": "## Full beginner walkthrough · 6:52\n\n@[youtube](azhahhDs6vU)\n\n[Open on YouTube](https://www.youtube.com/watch?v=azhahhDs6vU)\n\nFollow real n8n editor actions: import this workflow, map five exact fields, select an AppStruct credential, run a manual review, inspect all CSV rows, and test the optional counts-only email. The lesson demonstrates the row-limit error, restores the configuration, and explains the disabled schedule.\n\n**Practice result:** 6 rows reviewed, 4 needing review and 2 clean, using referenceDateOverride=2026-11-20 and timezone=UTC. Map id to request_key and dueDate to due_date.\n\n**Test scope:** Actual editor recording with English synthetic narration and captions, using a live, isolated AppStruct teaching table with fictional data. The email test uses a local SMTP capture, not external delivery. No credentials are included.\n\n[Written setup, fictional practice rows and observed CSV](https://blog.appstruct.ai/blog/n8n-service-request-queue-audit?utm_source=n8n_template&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_digest_overview#connect-an-appstruct-table-and-prepare-an-exception-summary)",
+        "color": 5,
+        "width": 800,
+        "height": 850
+      },
+      "position": [
+        -700,
+        -1080
+      ],
+      "id": "tutorial-video-note"
+    },
+    {
       "name": "Run a manual review",
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,

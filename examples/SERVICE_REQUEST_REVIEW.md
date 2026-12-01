@@ -4,6 +4,12 @@ Read an authorized AppStruct table, review missing owners, overdue dates and dup
 
 [Download the workflow JSON](service-request-queue-review.json) · [Full walkthrough and field-mapping exercise](https://blog.appstruct.ai/blog/n8n-service-request-queue-audit?utm_source=github&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_table_digest_repo_01#connect-an-appstruct-table-and-prepare-an-exception-summary)
 
+## Video walkthrough and practice files
+
+[Watch the full recorded lesson (6:52)](https://www.youtube.com/watch?v=azhahhDs6vU). English captions and chapters cover import, mapping, connection selection, the manual audit, CSV output, optional local email capture and a deliberate row-limit warning followed by its correction. The JSON includes the video in a Sticky Note.
+
+[Get the six fictional practice rows, field mapping and observed CSV](https://blog.appstruct.ai/blog/n8n-service-request-queue-audit?utm_source=github&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_table_digest_repo_01#watch-the-full-beginner-tutorial). With `referenceDateOverride=2026-11-20`, `timezone=UTC`, `id` mapped to `request_key` and `dueDate` mapped to `due_date`, the expected result is 6 reviewed, 4 needing review and 2 clean. Keep the deliberately invalid due date as text for the exercise.
+
 ## Before importing
 
 - Install the verified AppStruct node on n8n Cloud, or use self-hosted n8n 2.47.7+ with Node.js 24+ and `n8n-nodes-appstruct` 2.0.1. Follow the repository's [first-read instructions](../README.md#start-here-list-your-projects) first.
@@ -44,6 +50,6 @@ Each execution reviews the current snapshot. Repeated runs can repeat an email; 
 
 ## Validation and release status
 
-This is the same JSON distributed in the AppStruct blog walkthrough, with SHA-256 `41d4e661b4be90ee302f98bd60274ef1ff4adf22a25b772bb46a4ff231de2e4f`. It was exercised with six fixtures in a local n8n 2.47.7 runtime, mocked AppStruct HTTP and loopback SMTP. Those checks did not use a live customer account, send real email or independently test n8n Cloud.
+This is the same JSON distributed in the AppStruct blog walkthrough, with SHA-256 `cee9d1298f03d855ea39ee2a1f9808d42e9c689bf8fe120df5065ba777f20a28`. Earlier runtime checks exercised six fixtures with mocked AppStruct HTTP and loopback SMTP. The December 1 tutorial also records a real run on local n8n 2.47.7 against an isolated AppStruct teaching table: 6 fictional rows, 4 needing review and 2 clean. The CSV was downloaded and the optional email was captured locally. The tutorial uses synthetic narration; it does not test external email delivery, customer data or an AppStruct-owned n8n Cloud instance. The executable nodes and connections are unchanged; this update adds the tutorial Sticky Note.
 
 The AppStruct node is verified and live on n8n Cloud. This workflow is an example, not an approved n8n template. No new npm release is required to import this repository example.

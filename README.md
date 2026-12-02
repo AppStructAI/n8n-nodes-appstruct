@@ -18,6 +18,8 @@ This community package works with **App Builder projects and tables**. Docs, She
 
 [Watch the full tutorial on YouTube (6:52)](https://www.youtube.com/watch?v=azhahhDs6vU). Follow real n8n editor actions: import the workflow, map five source fields, select your saved connection, inspect a live read, download the CSV and recognize an incomplete result. English captions and chapters are included.
 
+[Watch on AppStruct with 12 chapter controls, English captions and the full transcript](https://blog.appstruct.ai/watch/appstruct-n8n-queue-review?utm_source=github&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_table_digest_repo_01). The video loads when you press Play; the practice files and written setup are linked beside it.
+
 <a href="https://www.youtube.com/watch?v=azhahhDs6vU"><img src="https://blog.appstruct.ai/static/images/blog/n8n-queue-full-tutorial.jpg" width="480" alt="Watch the AppStruct and n8n request-queue review tutorial: CSV and exception summary." /></a>
 
 [Get the free workflow, six fictional practice rows and observed CSV](https://blog.appstruct.ai/blog/n8n-service-request-queue-audit?utm_source=github&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_table_digest_repo_01#watch-the-full-beginner-tutorial). The repository's [connected-table example](examples/service-request-queue-review.json) embeds the same video in a Sticky Note.

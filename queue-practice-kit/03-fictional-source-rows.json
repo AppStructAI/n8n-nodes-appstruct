@@ -1,0 +1,54 @@
+{
+  "referenceDate": "2026-11-20",
+  "fields": {
+    "id": "request_key",
+    "request": "request",
+    "status": "status",
+    "owner": "owner",
+    "dueDate": "due_date"
+  },
+  "rows": [
+    {
+      "request_key": "REQ-001",
+      "request": "Replace the demo kiosk label",
+      "status": "new",
+      "owner": "Alex",
+      "due_date": "2026-11-21"
+    },
+    {
+      "request_key": "REQ-002",
+      "request": "Review the sample access request",
+      "status": "in_progress",
+      "owner": "",
+      "due_date": "2026-11-19"
+    },
+    {
+      "request_key": "REQ-003",
+      "request": "Close the practice onboarding task",
+      "status": "done",
+      "owner": "",
+      "due_date": "2026-11-18"
+    },
+    {
+      "request_key": "REQ-004",
+      "request": "Check the fictional room display",
+      "status": "new",
+      "owner": "Mira",
+      "due_date": "2026-11-22"
+    },
+    {
+      "request_key": "REQ-004",
+      "request": "Check the fictional printer label",
+      "status": "new",
+      "owner": "Sam",
+      "due_date": "2026-11-22"
+    },
+    {
+      "request_key": "",
+      "request": "",
+      "status": "waiting",
+      "owner": "",
+      "due_date": "2026-02-30"
+    }
+  ]
+}

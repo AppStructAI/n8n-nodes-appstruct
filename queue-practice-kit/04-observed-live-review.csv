@@ -1,0 +1,8 @@
+﻿row_type,reference_date,source_row,id,request,status,owner,due_date,overdue,needs_review,flags,recommendation,total_rows,clean_rows,review_rows,overdue_rows,unassigned_rows,duplicate_id_rows,duplicate_ids
+summary,2026-11-20,,,,,,,,,,,6,2,4,1,1,2,1
+request,2026-11-20,1,REQ-001,Replace the demo kiosk label,new,Alex,2026-11-21,FALSE,FALSE,,Ready for the next step,,,,,,,
+request,2026-11-20,2,REQ-002,Review the sample access request,in_progress,,2026-11-19,TRUE,TRUE,unassigned; overdue,Assign owner and review overdue request,,,,,,,
+request,2026-11-20,3,REQ-003,Close the practice onboarding task,done,,2026-11-18,FALSE,FALSE,,Closed: no next action,,,,,,,
+request,2026-11-20,4,REQ-004,Check the fictional room display,new,Mira,2026-11-22,FALSE,TRUE,duplicate_id,Hold: correct data before automation,,,,,,,
+request,2026-11-20,5,REQ-004,Check the fictional printer label,new,Sam,2026-11-22,FALSE,TRUE,duplicate_id,Hold: correct data before automation,,,,,,,
+request,2026-11-20,6,,,waiting,,2026-02-30,FALSE,TRUE,missing_id; missing_request; unknown_status; invalid_due_date,Hold: correct data before automation,,,,,,,

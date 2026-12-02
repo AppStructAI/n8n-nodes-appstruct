@@ -22,6 +22,8 @@ This community package works with **App Builder projects and tables**. Docs, She
 
 [Get the free workflow, six fictional practice rows and observed CSV](https://blog.appstruct.ai/blog/n8n-service-request-queue-audit?utm_source=github&utm_medium=referral&utm_campaign=queue_audit_20261120&utm_content=live_table_digest_repo_01#watch-the-full-beginner-tutorial). The repository's [connected-table example](examples/service-request-queue-review.json) embeds the same video in a Sticky Note.
 
+**Prefer one download?** [Get the complete queue-review practice kit (ZIP, 20.3 KiB)](https://github.com/AppStructAI/n8n-nodes-appstruct/releases/download/v2.0.1/appstruct-n8n-queue-practice-kit-20261202.zip): two inactive workflows, six fictional source rows, the observed CSV, English captions and a start guide with nine retest cases. Start with the credential-free sample or follow the connected-table lesson. [Inspect the files](queue-practice-kit/START-HERE.md) or reproduce the archive with `python3 scripts/build-queue-practice-kit.py`. The checksum list covers each learning file. This companion was assembled December 2; the npm package version stays at 2.0.1.
+
 The lesson uses an isolated AppStruct teaching table: 6 rows reviewed, 4 needing review and 2 clean. It leaves source records unchanged. The optional email demonstration captures a message on a local SMTP server; it does not demonstrate external delivery. The narration uses a synthetic English voice. The workflow was re-submitted to n8n on December 1 and is under review; it is not an approved catalog template. This documentation update does not change the npm package version.
 
 ## Try the polling example before connecting an account
